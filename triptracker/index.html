@@ -156,17 +156,15 @@
         .shot-caption { text-align: center; font-size: 15px; color: var(--muted); margin-top: 22px; }
 
         /* Steps */
-        .setup-shots { margin-top: 40px; }
-        .setup-shots-title { font-size: 15px; font-weight: 600; color: var(--muted); text-align: center; margin-bottom: 18px; }
-        .setup-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: start; }
-        .setup-shot { margin: 0; }
-        .setup-shot .frame { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow-md); overflow: hidden; }
-        .setup-shot img { display: block; width: 100%; height: auto; aspect-ratio: 29 / 20; object-fit: cover; object-position: top center; }
-        .setup-shot img.top-left { object-position: top left; }
-        :root[data-theme="night"] .setup-shot img { filter: brightness(0.92); }
-        .setup-shot figcaption { margin-top: 12px; font-size: 15px; color: var(--muted); line-height: 1.5; }
-        .setup-shot figcaption strong { color: var(--text); font-weight: 600; }
-        @media (max-width: 900px) { .setup-grid { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; } }
+        .step { display: flex; flex-direction: column; }
+        .step-media { margin-top: auto; padding-top: 22px; }
+        .step-media-box { height: 300px; border-radius: 14px; background: var(--page); border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 18px; }
+        .step-media img { display: block; border-radius: 10px; box-shadow: var(--shadow-md); }
+        .step-media .shot-wide { width: 100%; height: auto; max-height: 100%; object-fit: contain; }
+        .step-media .shot-phone { height: 264px; width: auto; border-radius: 18px; border: 5px solid #1c1c1e; }
+        .step-media .shot-small { width: 100%; height: auto; }
+        @media (max-width: 900px) { .step-media-box { height: auto; } }
+        :root[data-theme="night"] .step-media img { filter: brightness(0.92); }
         .steps { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
         .step { background: var(--page); border-radius: 20px; padding: 34px 30px 36px; border: 1px solid var(--line); }
         .step-num { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--graphite); color: var(--graphite-ink); font-weight: 700; font-size: 18px; margin-bottom: 22px; }
@@ -353,35 +351,21 @@
                 <span class="step-num" aria-hidden="true">1</span>
                 <h3>Before you go</h3>
                 <p>Add your bookings, photos of tickets, and a short note about who's going where. Trip Watch builds the plan. You check it and fill in anything missing.</p>
+                <div class="step-media"><div class="step-media-box"><img class="shot-wide" src="assets/setup-read.jpg" width="645" height="460" loading="lazy" alt="Train times read from a photo of a ticket, with one blurry booking number marked Please check"></div></div>
             </li>
             <li class="step reveal">
                 <span class="step-num" aria-hidden="true">2</span>
                 <h3>On the way</h3>
                 <p>Each traveller gets their own check-in link. One tap says "I'm here." They can add a note or a voice message.</p>
+                <div class="step-media"><div class="step-media-box"><img class="shot-phone" src="assets/step-checkin.jpg" width="390" height="780" loading="lazy" alt="The check-in page on a traveller's phone, with a large green Check-in button"></div></div>
             </li>
             <li class="step reveal">
                 <span class="step-num" aria-hidden="true">3</span>
                 <h3>At home</h3>
                 <p>Followers see the map, the plan, flights, weather and any warnings, plus a short note on how things are going.</p>
+                <div class="step-media"><div class="step-media-box"><img class="shot-small" src="assets/step-dashboard.jpg" width="800" height="348" loading="lazy" alt="The followers' page: where everyone is on the map and what they are doing now"></div></div>
             </li>
         </ol>
-        <div class="setup-shots">
-            <p class="setup-shots-title reveal">Setting up a trip</p>
-            <div class="setup-grid">
-                <figure class="setup-shot reveal">
-                    <div class="frame"><img src="assets/setup-read.jpg" width="645" height="460" loading="lazy" alt="Train times read from a photo of a ticket, with one blurry booking number marked Please check"></div>
-                    <figcaption><strong>Reads your bookings.</strong> Tickets, emails and PDFs are turned into journeys and times. Anything it isn't sure about is marked for you to check.</figcaption>
-                </figure>
-                <figure class="setup-shot reveal">
-                    <div class="frame"><img src="assets/setup-plan.jpg" width="995" height="686" loading="lazy" alt="The trip put together: three groups starting from London, New York and Madrid, and the days they meet up and split"></div>
-                    <figcaption><strong>Puts the trip together.</strong> Who's travelling with whom, where they start, and when groups meet up or go their own ways.</figcaption>
-                </figure>
-                <figure class="setup-shot reveal">
-                    <div class="frame"><img class="top-left" src="assets/setup-details.jpg" width="1000" height="875" loading="lazy" alt="A short form asking for a missing flight number and times, with who is going on that flight"></div>
-                    <figcaption><strong>Asks only what's missing.</strong> A short form for the few things your bookings didn't say, like a flight number or who's going.</figcaption>
-                </figure>
-            </div>
-        </div>
     </div>
 </section>
 
@@ -535,7 +519,7 @@
     }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
     els.forEach(function (el) { io.observe(el); });
     // Cards side by side come in one after another.
-    document.querySelectorAll('.steps, .setup-grid, .features, .trust-grid').forEach(function (g) {
+    document.querySelectorAll('.steps, .features, .trust-grid').forEach(function (g) {
         Array.prototype.forEach.call(g.querySelectorAll(':scope > .reveal'), function (el, i) { el.style.setProperty('--delay', (Math.min(i, 5) * 0.09) + 's'); });
     });
 })();
