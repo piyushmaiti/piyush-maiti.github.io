@@ -101,8 +101,13 @@
         .h2 { font-size: clamp(32px, 4.2vw, 52px); font-weight: 700; line-height: 1.08; letter-spacing: -1px; margin-bottom: 18px; text-wrap: balance; }
         .lede { font-size: clamp(18px, 1.5vw, 21px); line-height: 1.6; color: var(--muted); max-width: 680px; }
         .head { margin-bottom: 34px; }
-        .intro .head { margin-bottom: 0; }
-        .intro .lede { max-width: 760px; }
+        .intro-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 56px; align-items: center; }
+        .intro-text .h2 { margin-bottom: 16px; }
+        .intro-text .lede { max-width: none; font-size: clamp(17px, 1.35vw, 19px); }
+        .intro-shot .browser { max-width: none; }
+        .intro-shot .browser img { aspect-ratio: auto; }
+        .intro-shot .shot-caption { margin-top: 16px; }
+        .intro-shot .shot-caption strong { color: var(--text); }
         .head.center { text-align: center; }
         .head.center .lede { margin: 0 auto; }
 
@@ -183,6 +188,7 @@
 
         /* ===== RESPONSIVE ===== */
         @media (max-width: 980px) {
+            .intro-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
             .features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
             .trust-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
             .steps { grid-template-columns: minmax(0, 1fr); max-width: 640px; margin: 0 auto; }
@@ -224,7 +230,7 @@
             <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M12 2a7.5 7.5 0 0 1 7.5 7.5c0 5.2-6.1 11.4-6.8 12.1a1 1 0 0 1-1.4 0C10.6 20.9 4.5 14.7 4.5 9.5A7.5 7.5 0 0 1 12 2zm0 4.5a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
             Trip Watch
         </a>
-        <a class="btn btn-dark btn-sm" href="mailto:maitikpiyush@gmail.com?subject=Trip%20Watch%3A%20setting%20up%20a%20trip">Email me</a>
+        <a class="btn btn-dark btn-sm" href="#contact">Get started</a>
     </div>
 </header>
 
@@ -238,36 +244,25 @@
         <h1 id="hero-h">Know they're okay, without calling every hour.</h1>
         <p class="hero-lede">Trip Watch gives the people you choose one private page to follow your trip. Travellers check in with one tap. Everyone else sees where they are and what's next.</p>
         <div class="hero-actions">
-            <a class="btn btn-light" href="mailto:maitikpiyush@gmail.com?subject=Trip%20Watch%3A%20setting%20up%20a%20trip">
+            <a class="btn btn-light" href="#contact">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg>
                 Try it with your trip
             </a>
             <a class="btn btn-ghost" href="#how">How it works</a>
         </div>
-        <p class="hero-note">Free to use. Online setup isn't open yet, so email me and we'll set it up together.</p>
+        <p class="hero-note">Free to use. Online setup opens soon.</p>
     </div>
     <p class="photo-credit">Trillium Lake and Mt. Hood, Oregon · Photo by <a href="https://piyushkmaiti.com/portfolio.html" target="_blank" rel="noopener">Piyush Maiti</a></p>
 </section>
 
-<!-- INTRO -->
+<!-- INTRO + DASHBOARD -->
 <section class="section section-white intro" aria-labelledby="intro-h">
-    <div class="wrap">
-        <div class="head center reveal">
+    <div class="wrap intro-grid">
+        <div class="intro-text reveal">
             <h2 class="h2" id="intro-h">Peace of mind for the family</h2>
             <p class="lede">When someone you love is travelling, you want to know they're safe. But you don't want to keep calling, and they don't want to keep texting. Trip Watch keeps everyone in the loop without the back-and-forth. Travellers tap once to check in. Everyone at home sees where they are, what's coming up, and whether anything needs attention, like a long stop, a delayed flight or bad weather on the road. And when it's worth giving them a call, it tells you.</p>
         </div>
-    </div>
-</section>
-
-<!-- PRODUCT -->
-<section class="section" aria-labelledby="product-h">
-    <div class="wrap">
-        <div class="head center reveal">
-            <p class="eyebrow">The trip page</p>
-            <h2 class="h2" id="product-h">Single dashboard for the whole trip.</h2>
-            <p class="lede">Followers open a link. No sign-in, nothing to install.</p>
-        </div>
-        <figure class="reveal">
+        <figure class="intro-shot reveal">
             <div class="browser">
                 <div class="browser-bar" aria-hidden="true">
                     <div class="browser-dots"><span></span><span></span><span></span></div>
@@ -276,7 +271,7 @@
                 <img src="assets/dashboard-full.jpg" width="1400" height="1100" loading="lazy" decoding="async"
                      alt="An example trip page for a made-up trip in Portugal: what's happening now, who is where, a map with three groups (John and Sam driving to Ericeira, Jane and Maria on the train to Sintra, Alex walking to a museum), and the weather and alerts">
             </div>
-            <figcaption class="shot-caption">An example trip page.</figcaption>
+            <figcaption class="shot-caption"><strong>Single dashboard for the whole trip.</strong> Followers open a link. No sign-in, nothing to install.</figcaption>
         </figure>
     </div>
 </section>
@@ -446,12 +441,11 @@
          alt="Visitors walking a long boardwalk across a steaming geyser basin in Yellowstone National Park under a wide blue sky">
     <div class="closing-inner reveal">
         <h2 id="contact-h">Planning a trip?</h2>
-        <p>Email me where you're going, when, and who's travelling. I'll help you set it up.</p>
+        <p>Tell me where you're going, when, and who's travelling. Online setup isn't open yet, so I'll help you set it up.</p>
         <a class="btn btn-light" href="mailto:maitikpiyush@gmail.com?subject=Trip%20Watch%3A%20setting%20up%20a%20trip">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg>
             Email me
         </a>
-        <p class="email-line">Or write to <a href="mailto:maitikpiyush@gmail.com">maitikpiyush@gmail.com</a></p>
     </div>
     <p class="photo-credit">Yellowstone National Park · Photo by <a href="https://piyushkmaiti.com/portfolio.html" target="_blank" rel="noopener">Piyush Maiti</a></p>
 </section>
