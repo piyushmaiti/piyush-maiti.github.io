@@ -79,12 +79,12 @@
         .brand:focus-visible { outline: 3px solid var(--green); outline-offset: 4px; border-radius: 6px; }
 
         /* ===== HERO ===== */
-        .hero { position: relative; min-height: min(92vh, 900px); display: flex; align-items: flex-end; color: var(--on-photo); overflow: hidden; background: var(--graphite); }
+        .hero { position: relative; min-height: min(82vh, 780px); display: flex; align-items: flex-end; color: var(--on-photo); overflow: hidden; background: var(--graphite); }
         .hero-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; }
         .hero::after { content: ''; position: absolute; inset: 0; background:
             linear-gradient(90deg, rgba(var(--photo-shade), 0.62) 0%, rgba(var(--photo-shade), 0.35) 45%, rgba(var(--photo-shade), 0.05) 75%),
             linear-gradient(0deg, rgba(var(--photo-shade), 0.55) 0%, rgba(var(--photo-shade), 0) 45%); }
-        .hero-content { position: relative; z-index: 1; width: 100%; padding-top: 140px; padding-bottom: 96px; }
+        .hero-content { position: relative; z-index: 1; width: 100%; padding-top: 120px; padding-bottom: 80px; }
         .hero-kicker { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; letter-spacing: 0.2px; padding: 7px 14px; border-radius: 999px; background: rgba(255, 255, 255, 0.14); border: 1px solid rgba(255, 255, 255, 0.28); backdrop-filter: blur(6px); margin-bottom: 22px; }
         .hero-kicker .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green-soft); box-shadow: 0 0 0 3px rgba(230, 245, 234, 0.3); }
         .hero h1 { font-size: clamp(40px, 6.2vw, 76px); font-weight: 700; line-height: 1.04; letter-spacing: -1.6px; max-width: 760px; margin-bottom: 20px; text-wrap: balance; text-shadow: 0 2px 24px rgba(var(--photo-shade), 0.25); }
@@ -95,12 +95,12 @@
         .photo-credit a { color: #fff; font-weight: 600; text-underline-offset: 2px; }
 
         /* ===== SECTIONS ===== */
-        .section { padding: 112px 0; }
+        .section { padding: 88px 0; }
         .section-white { background: var(--panel); }
         .eyebrow { font-size: 15px; font-weight: 600; color: var(--green); margin-bottom: 12px; }
         .h2 { font-size: clamp(32px, 4.2vw, 52px); font-weight: 700; line-height: 1.08; letter-spacing: -1px; margin-bottom: 18px; text-wrap: balance; }
         .lede { font-size: clamp(18px, 1.5vw, 21px); line-height: 1.6; color: var(--muted); max-width: 680px; }
-        .head { margin-bottom: 56px; }
+        .head { margin-bottom: 44px; }
         .head.center { text-align: center; }
         .head.center .lede { margin: 0 auto; }
 
@@ -161,7 +161,7 @@
         .closing { position: relative; color: var(--on-photo); overflow: hidden; background: var(--graphite); }
         .closing-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
         .closing::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(var(--photo-shade), 0.62), rgba(var(--photo-shade), 0.42)); }
-        .closing-inner { position: relative; z-index: 1; text-align: center; padding: 140px 32px; max-width: 760px; margin: 0 auto; }
+        .closing-inner { position: relative; z-index: 1; text-align: center; padding: 112px 32px; max-width: 760px; margin: 0 auto; }
         .closing h2 { font-size: clamp(36px, 5vw, 60px); font-weight: 700; letter-spacing: -1.2px; line-height: 1.05; margin-bottom: 18px; }
         .closing p { font-size: clamp(18px, 1.6vw, 21px); line-height: 1.6; color: rgba(255, 255, 255, 0.94); margin-bottom: 32px; }
         .closing .photo-credit { font-size: 12px; line-height: 1.4; margin: 0; color: rgba(255, 255, 255, 0.85); }
@@ -188,7 +188,7 @@
         }
         @media (max-width: 640px) {
             .wrap { padding: 0 20px; }
-            .section { padding: 76px 0; }
+            .section { padding: 64px 0; }
             .head { margin-bottom: 36px; }
             .hero { min-height: 640px; }
             .hero::after { background: linear-gradient(0deg, rgba(var(--photo-shade), 0.72) 0%, rgba(var(--photo-shade), 0.45) 55%, rgba(var(--photo-shade), 0.25) 100%); }
@@ -232,7 +232,7 @@
     <img class="hero-photo" src="assets/hero-mt-hood.jpg" srcset="assets/hero-mt-hood-1000.jpg 1000w, assets/hero-mt-hood.jpg 2000w" sizes="100vw" width="2000" height="1333" fetchpriority="high"
          alt="Mt. Hood rising above the still water of Trillium Lake in Oregon in early morning light, seen from a wooden boardwalk">
     <div class="wrap hero-content">
-        <p class="hero-kicker"><span class="dot" aria-hidden="true"></span>No app &middot; No accounts &middot; Free</p>
+        <p class="hero-kicker"><span class="dot" aria-hidden="true"></span>No app &middot; No accounts &middot; Free, non-commercial</p>
         <h1 id="hero-h">Know they're okay, without calling every hour.</h1>
         <p class="hero-lede">Trip Watch gives the people you choose one private page to follow your trip. Travellers check in with one tap. Everyone else sees where they are and what's next.</p>
         <div class="hero-actions">
@@ -447,7 +447,7 @@
 
 <footer class="footer">
     <div class="wrap footer-inner">
-        <p>&copy; 2026 Trip Watch &middot; Built by <a href="https://piyushkmaiti.com" target="_blank" rel="noopener">Piyush Maiti</a></p>
+        <p>&copy; 2026 Trip Watch &middot; Free for personal, non-commercial use only &middot; Built by <a href="https://piyushkmaiti.com" target="_blank" rel="noopener">Piyush Maiti</a></p>
         <a class="mail" href="mailto:maitikpiyush@gmail.com">maitikpiyush@gmail.com</a>
     </div>
 </footer>
