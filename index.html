@@ -552,6 +552,8 @@
             display: grid; place-items: start center; padding-top: 14px;
             background: repeating-linear-gradient(135deg, var(--bg-card) 0 10px, var(--stripe) 10px 20px);
         }
+        /* A real photo fills the card: drop the placeholder's top padding and stripes */
+        img.deck-media { padding: 0; background: none; }
         .deck-media span { font-family: var(--font-mono); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--text-secondary); }
         .deck-body {
             position: absolute; left: 0; right: 0; bottom: 0;
