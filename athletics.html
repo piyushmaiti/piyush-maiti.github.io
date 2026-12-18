@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>(function(){var d=document.documentElement;d.classList.add('js');var t=null;try{t=localStorage.getItem('pm-theme');}catch(e){}d.setAttribute('data-theme',t==='day'?'day':'night');})();</script>
+    <title>Athletics &mdash; Piyush Maiti</title>
+    <meta name="description" content="Piyush Maiti&rsquo;s endurance milestones: the San Francisco Marathon, a solo 100-mile century ride and the San Francisco Half Marathon, mapped from Strava.">
+    <link rel="canonical" href="https://piyushkmaiti.com/athletics.html">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Piyush Maiti">
+    <meta property="og:url" content="https://piyushkmaiti.com/athletics.html">
+    <meta property="og:title" content="Athletics &mdash; Piyush Maiti">
+    <meta property="og:description" content="Piyush Maiti&rsquo;s endurance milestones: the San Francisco Marathon, a solo 100-mile century ride and the San Francisco Half Marathon, mapped from Strava.">
+    <meta property="og:image" content="https://piyushkmaiti.com/images/portfolio/IMG_4659.jpg">
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@maitipiyush">
+    <meta name="twitter:title" content="Athletics &mdash; Piyush Maiti">
+    <meta name="twitter:description" content="Piyush Maiti&rsquo;s endurance milestones: the San Francisco Marathon, a solo 100-mile century ride and the San Francisco Half Marathon, mapped from Strava.">
+    <meta name="twitter:image" content="https://piyushkmaiti.com/images/portfolio/IMG_4659.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Noto+Sans:wdth,wght@62.5..100,600..800&family=DM+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #08080a; --bg2: #0f0f14; --card: #121218; --blue: #6fa3d8; --gold: #d4a853;
+            --blue-d: rgba(var(--blue-rgb),0.08); --gold-d: rgba(var(--gold-rgb),0.08);
+            --t1: #e8e6e1; --t2: #8a8a8f; --t3: #7c7c87; --brd: #1e1e26; --brd2: #2a2a35;
+            --fd: 'Playfair Display', Georgia, serif; --fh: 'Noto Sans', 'Arial Narrow', sans-serif; --fb: 'DM Sans', sans-serif; --fm: 'JetBrains Mono', monospace;
+            --eo: cubic-bezier(0.16, 1, 0.3, 1);
+            --blue-rgb: 111,163,216; --gold-rgb: 212,168,83;
+            --bg-rgb: 8,8,10; --shadow: rgba(0,0,0,0.4); --grain-opacity: 0.5;
+            --theme-pill-font: var(--fm);
+            color-scheme: dark;
+        }
+        :root[data-theme="day"] {
+            --bg: #f5f6f8; --bg2: #eceef2; --card: #ffffff; --blue: #2c659f; --gold: #8a5f12;
+            --t1: #17181d; --t2: #4b4e58; --t3: #686c78; --brd: #e1e4ea; --brd2: #cdd1da;
+            --blue-rgb: 44,101,159; --gold-rgb: 138,95,18;
+            --bg-rgb: 245,246,248; --shadow: rgba(23,24,29,0.10); --grain-opacity: 0.18;
+            color-scheme: light;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: var(--fb); background: var(--bg); color: var(--t1); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+        body::before { content: ''; position: fixed; inset: 0; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E"); pointer-events: none; z-index: 1000; opacity: var(--grain-opacity); }
+
+        .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(var(--bg-rgb),0.9); backdrop-filter: blur(20px); border-bottom: 1px solid var(--brd); padding: 0 60px; }
+        .nav-inner { max-width: 1300px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; height: 70px; }
+        .nav-logo { font-family: var(--fd); font-size: 22px; font-weight: 900; text-decoration: none; background: linear-gradient(135deg, var(--blue), var(--gold)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .nav-links { display: flex; gap: 32px; }
+        .nav-links a { font-family: var(--fm); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--t3); text-decoration: none; transition: color 0.3s; position: relative; }
+        .nav-links a:hover { color: var(--t1); }
+        .nav-links a.active { color: var(--blue); }
+        .nav-links a.active::after { content: ''; position: absolute; bottom: -4px; left: 0; right: 0; height: 1px; background: var(--blue); }
+
+        .hero { max-width: 1180px; margin: 0 auto; padding: 160px 60px 56px; }
+        .hero-label { font-family: var(--fm); font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
+        .hero h1 { font-family: var(--fh); font-stretch: 75%; font-size: clamp(44px, 7vw, 68px); font-weight: 800; line-height: 1.02; letter-spacing: -0.5px; }
+        .hero p { margin-top: 20px; max-width: 600px; font-size: 17px; line-height: 1.7; color: var(--t2); }
+
+        .ms-grid { max-width: 1180px; margin: 0 auto; padding: 0 60px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 28px; }
+        @media (min-width: 760px) { .ms-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+        .ms { background: var(--card); border: 1px solid var(--brd); border-radius: 14px; overflow: hidden; transition: border-color 0.3s, box-shadow 0.3s, translate 0.3s var(--eo); }
+        .ms:hover { border-color: var(--brd2); box-shadow: 0 18px 40px var(--shadow); translate: 0 -4px; }
+        .ms-link { display: flex; flex-direction: column; height: 100%; color: inherit; text-decoration: none; }
+        .ms-link:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px; border-radius: 14px; }
+        .ms-map { position: relative; background: var(--bg2); border-bottom: 1px solid var(--brd); }
+        /* Race photo fades in over the map on hover / keyboard focus */
+        /* Activity type badge on the map (stays above the hover photo) */
+        .ms-type { position: absolute; top: 12px; left: 12px; z-index: 2; display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px 5px 8px; border-radius: 100px; background: rgba(var(--bg-rgb), 0.88); border: 1px solid var(--brd2); font-family: var(--fm); font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--t1); }
+        .ms-type svg { width: 16px; height: 16px; fill: none; stroke: var(--gold); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+        .ms-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.5s var(--eo); }
+        .ms:hover .ms-photo, .ms-link:focus-visible .ms-photo { opacity: 1; }
+        .ms:hover .ms-photo-alt, .ms-link:focus-visible .ms-photo-alt { opacity: 0; animation: photo-swap 7s 1.5s infinite; }
+        @keyframes photo-swap { 0%, 100% { opacity: 0; } 40%, 85% { opacity: 1; } }
+        .map { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; }
+        .map-day { display: none; }
+        :root[data-theme="day"] .map-day { display: block; }
+        :root[data-theme="day"] .map-night { display: none; }
+        .ms-body { padding: 22px 24px 0; flex: 1; }
+        .ms-meta { font-family: var(--fm); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--t2); }
+        .ms-title { margin-top: 8px; font-family: var(--fh); font-stretch: 75%; font-size: 28px; line-height: 1.1; font-weight: 700; }
+        .ms-stats { margin-top: 22px; padding: 18px 24px 0; border-top: 1px solid var(--brd); display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+        .ms-stats div { display: flex; flex-direction: column-reverse; gap: 4px; }
+        .ms-stats dd { font-family: var(--fh); font-stretch: 75%; font-weight: 700; font-size: 30px; line-height: 1.1; color: var(--gold); }
+        .ms-stats dt { font-family: var(--fm); font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--t2); }
+        .ms-strava { display: block; padding: 16px 24px 20px; font-family: var(--fm); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--blue); }
+        .ms:hover .ms-strava { text-decoration: underline; text-underline-offset: 3px; }
+        .sec-head { max-width: 1180px; margin: 0 auto; padding: 96px 60px 32px; }
+        .sec-head h2 { font-family: var(--fh); font-stretch: 75%; font-size: clamp(34px, 5vw, 46px); font-weight: 800; line-height: 1.05; letter-spacing: -0.3px; }
+        .note a { color: inherit; }
+        .note { max-width: 1180px; margin: 28px auto 0; padding: 0 60px; font-family: var(--fm); font-size: 12px; color: var(--t3); }
+
+        .footer { background: var(--bg); border-top: 1px solid var(--brd); padding: 50px 60px; margin-top: 100px; }
+        .footer-inner { max-width: 1300px; margin: 0 auto; text-align: center; }
+        .footer p { font-size: 14px; color: var(--t3); font-weight: 300; }
+        .footer a { color: var(--blue); text-decoration: none; }
+
+        .js .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s var(--eo), transform 0.7s var(--eo); }
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+
+        .theme-pill { position: relative; display: inline-grid; grid-template-columns: 1fr 1fr; align-items: center; padding: 3px; border-radius: 100px; border: 1px solid var(--brd2); background: var(--bg2); box-shadow: 0 2px 10px var(--shadow); cursor: pointer; font: inherit; color: inherit; }
+        .theme-pill:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+        .theme-opt { position: relative; z-index: 1; display: inline-flex; align-items: center; justify-content: center; padding: 6px 10px; border-radius: 100px; font-family: var(--theme-pill-font, monospace); font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--t3); transition: color 0.4s var(--eo); }
+        .theme-opt svg { width: 14px; height: 14px; flex: none; }
+        .theme-knob { position: absolute; top: 3px; bottom: 3px; left: 3px; width: calc(50% - 3px); border-radius: 100px; background: var(--gold-d); border: 1px solid var(--gold); transition: transform 0.45s var(--eo); }
+        :root[data-theme="night"] .theme-knob { transform: translateX(100%); }
+        :root[data-theme="day"] .theme-day, :root[data-theme="night"] .theme-night { color: var(--gold); }
+        /* smooth colour change only while switching */
+        .theme-anim, .theme-anim *, .theme-anim *::before, .theme-anim *::after { transition: background-color 0.5s var(--eo), color 0.5s var(--eo), border-color 0.5s var(--eo), box-shadow 0.5s var(--eo) !important; }
+        .theme-pill.floating { position: fixed; top: 16px; right: 16px; z-index: 1001; }
+        /* keep the nav links clear of the fixed pill */
+        .nav-inner { padding-right: 76px; }
+
+        .theme-anim, .theme-anim *, .theme-anim *::before, .theme-anim *::after { transition: background-color 0.5s var(--eo), color 0.5s var(--eo), border-color 0.5s var(--eo), box-shadow 0.5s var(--eo) !important; }
+
+        @view-transition { navigation: auto; }
+        html.theme-vt::view-transition-old(root), html.theme-vt::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+        @media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+
+        @media (max-width: 768px) {
+            .nav { padding: 0 20px; } .nav-links { display: none; }
+            .hero { padding: 120px 20px 40px; } .ms-grid, .note { padding: 0 20px; } .sec-head { padding: 64px 20px 24px; } .footer { padding: 40px 20px; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+        }
+    </style>
+</head>
+<body>
+<button type="button" class="theme-pill floating" role="switch" aria-checked="false" aria-label="Day view" title="Day / night view"><span class="theme-knob" aria-hidden="true"></span><span class="theme-opt theme-day" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span><span class="theme-opt theme-night" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span></button>
+
+<nav class="nav"><div class="nav-inner">
+    <a href="index.html" class="nav-logo">Piyush Maiti</a>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="research.html">Research</a>
+        <a href="portfolio.html">Photography</a>
+        <a href="athletics.html" class="active" aria-current="page">Athletics</a>
+    </div>
+</div></nav>
+
+<main>
+    <header class="hero">
+        <p class="hero-label">Athletics</p>
+        <h1>Three days I&rsquo;m proud of.</h1>
+        <p>I came to endurance sport fairly recently. These are the milestones so far, mapped from Strava.</p>
+    </header>
+
+    <!-- Milestones, newest first. Maps are static images (images/athletics/maps/<route>-night|day.jpg) rendered once
+         from Strava routes on OpenStreetMap tiles; the century ride hides 1 km around home. Links open the Strava activity. -->
+    <section class="ms-grid" aria-label="Milestones">
+        <article class="ms reveal">
+            <a class="ms-link" href="https://www.strava.com/activities/19476887132" target="_blank" rel="noopener">
+                <div class="ms-map">
+                    <span class="ms-type"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="14.5" cy="4.5" r="1.8"/><path d="M13 8l-2.5 5.5M8 10.5L10.5 8H13l2 3 3 .5M10.5 13.5l3 2.5-1 5M10.5 13.5L8.5 17 5 17.5"/></svg>Run</span>
+                    <img class="map map-night" src="images/athletics/maps/sf-marathon-2026-night.jpg" width="800" height="600" alt="Route of the San Francisco Marathon on a map" loading="lazy">
+                    <img class="map map-day" src="images/athletics/maps/sf-marathon-2026-day.jpg" width="800" height="600" alt="Route of the San Francisco Marathon on a map" loading="lazy">
+                    <img class="ms-photo" src="images/athletics/photos/sf-marathon-2026.jpg" alt="The 2026 San Francisco Marathon finisher medal" style="object-position: 50% 60%" loading="lazy">
+                </div>
+                <div class="ms-body">
+                    <p class="ms-meta"><time datetime="2026-07-26">26 Jul 2026</time> &middot; Race</p>
+                    <h2 class="ms-title">San Francisco Marathon</h2>
+                </div>
+                <dl class="ms-stats">
+                    <div><dt>Distance</dt><dd>42.66 km</dd></div>
+                    <div><dt>Pace</dt><dd>7:58 /km</dd></div>
+                </dl>
+                <span class="ms-strava">View on Strava <span aria-hidden="true">&nearr;</span></span>
+            </a>
+        </article>
+        <article class="ms reveal">
+            <a class="ms-link" href="https://www.strava.com/activities/14887348574" target="_blank" rel="noopener">
+                <div class="ms-map">
+                    <span class="ms-type"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg>Ride</span>
+                    <img class="map map-night" src="images/athletics/maps/century-ride-2025-night.jpg" width="800" height="600" alt="Route of the Century ride: 100 miles on a map" loading="lazy">
+                    <img class="map map-day" src="images/athletics/maps/century-ride-2025-day.jpg" width="800" height="600" alt="Route of the Century ride: 100 miles on a map" loading="lazy">
+                </div>
+                <div class="ms-body">
+                    <p class="ms-meta"><time datetime="2025-06-22">22 Jun 2025</time> &middot; Solo</p>
+                    <h2 class="ms-title">Century ride: 100 miles</h2>
+                </div>
+                <dl class="ms-stats">
+                    <div><dt>Distance</dt><dd>162.5 km</dd></div>
+                    <div><dt>Avg speed</dt><dd>17.7 km/h</dd></div>
+                </dl>
+                <span class="ms-strava">View on Strava <span aria-hidden="true">&nearr;</span></span>
+            </a>
+        </article>
+        <article class="ms reveal">
+            <a class="ms-link" href="https://www.strava.com/activities/15255649541" target="_blank" rel="noopener">
+                <div class="ms-map">
+                    <span class="ms-type"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="14.5" cy="4.5" r="1.8"/><path d="M13 8l-2.5 5.5M8 10.5L10.5 8H13l2 3 3 .5M10.5 13.5l3 2.5-1 5M10.5 13.5L8.5 17 5 17.5"/></svg>Run</span>
+                    <img class="map map-night" src="images/athletics/maps/sf-half-marathon-2025-night.jpg" width="800" height="600" alt="Route of the San Francisco Half Marathon on a map" loading="lazy">
+                    <img class="map map-day" src="images/athletics/maps/sf-half-marathon-2025-day.jpg" width="800" height="600" alt="Route of the San Francisco Half Marathon on a map" loading="lazy">
+                    <img class="ms-photo" src="images/athletics/photos/sf-half-marathon-2025.jpg" alt="The 2025 San Francisco Half Marathon medal and race bib" style="object-position: 50% 35%" loading="lazy">
+                </div>
+                <div class="ms-body">
+                    <p class="ms-meta"><time datetime="2025-07-27">27 Jul 2025</time> &middot; Race</p>
+                    <h2 class="ms-title">San Francisco Half Marathon</h2>
+                </div>
+                <dl class="ms-stats">
+                    <div><dt>Distance</dt><dd>21.1 km</dd></div>
+                    <div><dt>Pace</dt><dd>7:05 /km</dd></div>
+                </dl>
+                <span class="ms-strava">View on Strava <span aria-hidden="true">&nearr;</span></span>
+            </a>
+        </article>
+    </section>
+
+    <!-- Trail runs: favourites, newest first. Slacker Hill Fridays is a weekly run; its card shows the 14 Aug 2026 one.
+         To add a hover photo, put
+         <img class="ms-photo" src="images/athletics/photos/NAME.jpg" alt="..."> after the two map images
+         (a second one with class "ms-photo ms-photo-alt" alternates with the first while hovered). -->
+    <header class="sec-head reveal">
+        <p class="hero-label">Trail runs</p>
+        <h2>Favourite trails so far</h2>
+    </header>
+    <section class="ms-grid ms-grid-4" aria-label="Trail runs">
+        <article class="ms reveal">
+            <a class="ms-link" href="https://www.strava.com/activities/20090266744" target="_blank" rel="noopener">
+                <div class="ms-map">
+                    <span class="ms-type"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3l4 8 5-5 5 15H2L8 3z"/></svg>Trail run</span>
+                    <img class="map map-night" src="images/athletics/maps/tahoe-blues-2026-night.jpg" width="800" height="600" alt="Route of the Tahoe Blues run on a map" loading="lazy">
+                    <img class="map map-day" src="images/athletics/maps/tahoe-blues-2026-day.jpg" width="800" height="600" alt="Route of the Tahoe Blues run on a map" loading="lazy">
+                </div>
+                <div class="ms-body">
+                    <p class="ms-meta"><time datetime="2026-09-08">8 Sep 2026</time> &middot; Lake Tahoe</p>
+                    <h3 class="ms-title">Tahoe Blues</h3>
+                </div>
+                <dl class="ms-stats">
+                    <div><dt>Distance</dt><dd>6.73 km</dd></div>
+                    <div><dt>Pace</dt><dd>9:49 /km</dd></div>
+                </dl>
+                <span class="ms-strava">View on Strava <span aria-hidden="true">&nearr;</span></span>
+            </a>
+        </article>
+        <article class="ms reveal">
+            <a class="ms-link" href="https://www.strava.com/activities/19739956294" target="_blank" rel="noopener">
+                <div class="ms-map">
+                    <span class="ms-type"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3l4 8 5-5 5 15H2L8 3z"/></svg>Trail run</span>
+                    <img class="map map-night" src="images/athletics/maps/slacker-hill-fridays-night.jpg" width="800" height="600" alt="Route of the Slacker Hill Fridays run on a map" loading="lazy">
+                    <img class="map map-day" src="images/athletics/maps/slacker-hill-fridays-day.jpg" width="800" height="600" alt="Route of the Slacker Hill Fridays run on a map" loading="lazy">
+                    <img class="ms-photo" src="images/athletics/photos/slacker-hill-fridays.jpg" alt="Two runners heading toward the Golden Gate Bridge in fog" style="object-position: 50% 88%" loading="lazy">
+                </div>
+                <div class="ms-body">
+                    <p class="ms-meta">Most Fridays &middot; Marin Headlands</p>
+                    <h3 class="ms-title">Slacker Hill Fridays</h3>
+                </div>
+                <dl class="ms-stats">
+                    <div><dt>Distance</dt><dd>5.47 km</dd></div>
+                    <div><dt>Pace</dt><dd>8:58 /km</dd></div>
+                </dl>
+                <span class="ms-strava">View on Strava <span aria-hidden="true">&nearr;</span></span>
+            </a>
+        </article>
+        <article class="ms reveal">
+            <a class="ms-link" href="https://www.strava.com/activities/18256638281" target="_blank" rel="noopener">
+                <div class="ms-map">
+                    <span class="ms-type"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3l4 8 5-5 5 15H2L8 3z"/></svg>Trail run</span>
+                    <img class="map map-night" src="images/athletics/maps/mini-ninja-2026-night.jpg" width="800" height="600" alt="Route of the Mini Ninja run on a map" loading="lazy">
+                    <img class="map map-day" src="images/athletics/maps/mini-ninja-2026-day.jpg" width="800" height="600" alt="Route of the Mini Ninja run on a map" loading="lazy">
+                    <img class="ms-photo" src="images/athletics/photos/mini-ninja-2026.jpg" alt="Piyush running a dirt fire road in the Marin Headlands" style="object-position: 50% 70%" loading="lazy">
+                </div>
+                <div class="ms-body">
+                    <p class="ms-meta"><time datetime="2026-04-25">25 Apr 2026</time> &middot; Marin Headlands</p>
+                    <h3 class="ms-title">Mini Ninja</h3>
+                </div>
+                <dl class="ms-stats">
+                    <div><dt>Distance</dt><dd>12.84 km</dd></div>
+                    <div><dt>Pace</dt><dd>9:18 /km</dd></div>
+                </dl>
+                <span class="ms-strava">View on Strava <span aria-hidden="true">&nearr;</span></span>
+            </a>
+        </article>
+        <article class="ms reveal">
+            <a class="ms-link" href="https://www.strava.com/activities/15347438633" target="_blank" rel="noopener">
+                <div class="ms-map">
+                    <span class="ms-type"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3l4 8 5-5 5 15H2L8 3z"/></svg>Trail run</span>
+                    <img class="map map-night" src="images/athletics/maps/paradise-2025-night.jpg" width="800" height="600" alt="Route of the Paradise trail run on a map" loading="lazy">
+                    <img class="map map-day" src="images/athletics/maps/paradise-2025-day.jpg" width="800" height="600" alt="Route of the Paradise trail run on a map" loading="lazy">
+                    <img class="ms-photo" src="images/athletics/photos/paradise-2025-rainier.jpg" alt="Mount Rainier above a sea of clouds from the Skyline Trail" loading="lazy">
+                    <img class="ms-photo ms-photo-alt" src="images/athletics/photos/paradise-2025-fog.jpg" alt="Subalpine firs and wildflowers in fog at Paradise" style="object-position: 50% 75%" loading="lazy">
+                </div>
+                <div class="ms-body">
+                    <p class="ms-meta"><time datetime="2025-08-04">4 Aug 2025</time> &middot; Mount Rainier</p>
+                    <h3 class="ms-title">Paradise trail</h3>
+                </div>
+                <dl class="ms-stats">
+                    <div><dt>Distance</dt><dd>7.15 km</dd></div>
+                    <div><dt>Pace</dt><dd>13:44 /km</dd></div>
+                </dl>
+                <span class="ms-strava">View on Strava <span aria-hidden="true">&nearr;</span></span>
+            </a>
+        </article>
+    </section>
+    <p class="note">Race pace uses finish time; other runs use moving pace, and the century ride shows moving average speed. Maps &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors.</p>
+</main>
+
+<footer class="footer"><div class="footer-inner">
+    <p>&copy; 2026 Piyush Maiti. All rights reserved.</p>
+    <p style="margin-top: 10px;"><a href="mailto:maitikpiyush@gmail.com">maitikpiyush@gmail.com</a></p>
+</div></footer>
+
+<script>
+        const obs = new IntersectionObserver(entries => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+        }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+        document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+        // Day / night toggle (choice is shared by all pages via localStorage 'pm-theme')
+        (function () {
+            var root = document.documentElement;
+            var pills = document.querySelectorAll('.theme-pill');
+            function sync() {
+                var day = root.getAttribute('data-theme') === 'day';
+                pills.forEach(function (p) { p.setAttribute('aria-checked', day ? 'true' : 'false'); });
+            }
+            pills.forEach(function (p) {
+                p.addEventListener('click', function () {
+                    var next = root.getAttribute('data-theme') === 'day' ? 'night' : 'day';
+                    function apply() {
+                        root.setAttribute('data-theme', next);
+                        try { localStorage.setItem('pm-theme', next); } catch (e) {}
+                        sync();
+                    }
+                    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                    if (document.startViewTransition && !reduce) {
+                        // Circular reveal from the centre of the pill
+                        var r = p.getBoundingClientRect();
+                        var x = r.left + r.width / 2, y = r.top + r.height / 2;
+                        var radius = Math.hypot(Math.max(x, window.innerWidth - x), Math.max(y, window.innerHeight - y));
+                        root.classList.add('theme-vt');
+                        var started = false;
+                        var vt = document.startViewTransition(function () { started = true; apply(); });
+                        // Safety net: if the transition doesn't start quickly, switch instantly
+                        setTimeout(function () { if (!started) vt.skipTransition(); }, 500);
+                        vt.ready.then(function () {
+                            root.animate(
+                                { clipPath: ['circle(0px at ' + x + 'px ' + y + 'px)', 'circle(' + radius + 'px at ' + x + 'px ' + y + 'px)'] },
+                                { duration: 1100, easing: 'cubic-bezier(0.45, 0, 0.25, 1)', pseudoElement: '::view-transition-new(root)' }
+                            );
+                        }).catch(function () {});  // skipped (e.g. another transition started): the theme still switches
+                        vt.finished.finally(function () { root.classList.remove('theme-vt'); });
+                    } else {
+                        root.classList.add('theme-anim');
+                        apply();
+                        setTimeout(function () { root.classList.remove('theme-anim'); }, 600);
+                    }
+                });
+            });
+            sync();
+        })();
+</script>
+</body>
+</html>

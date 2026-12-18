@@ -528,7 +528,7 @@
             max-width: none;  /* fill the column */
         }
 
-        /* ===== CARD DECK (Food / Coffee / Athletics) ===== */
+        /* ===== CARD DECK (Athletics / Food / Coffee) ===== */
         .deck { position: relative; height: 0; padding-bottom: calc(var(--w) * 1.3333% + 40px); margin-top: 32px; cursor: pointer; outline: none; }
         .deck:focus-visible { outline: 1px dashed var(--border-hover); outline-offset: 6px; border-radius: 8px; }
         .deck-card {
@@ -562,6 +562,8 @@
         .deck-name { font-family: var(--font-display); font-size: 20px; font-weight: 700; color: #f2f0eb; line-height: 1.1; }
         .deck-hint { font-family: var(--font-mono); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text-muted); text-align: center; margin-top: 4px; transition: opacity 0.3s; }
         .deck:hover + .deck-hint, .deck:focus-within + .deck-hint, .deck.open + .deck-hint { opacity: 0; }
+        .deck-link { display: block; color: inherit; text-decoration: none; }
+        .deck-link:focus-visible { outline: 2px solid var(--accent-blue); outline-offset: 3px; }
 
         /* ===== PROJECTS ===== */
         .projects-section {
@@ -1017,29 +1019,30 @@
                     same itch for precision, and photography keeps me paying attention to the world around me.
                 </p>
 
-                <!-- Food / Coffee / Athletics: a fanned deck that spreads on hover, focus or tap.
-                     Food is listed first and sits on top. To add a photo, replace a .deck-media div with
-                     <img class="deck-media" src="images/..." alt="...">. Wrap a card in <a href="food.html"> once its page exists. -->
-                <div class="deck" style="--w: 31" tabindex="0" role="group" aria-label="Food, Coffee and Athletics. Coming soon.">
-                    <article class="deck-card" style="--k: -1; --j: 0">
+                <!-- Athletics / Food / Coffee: a fanned deck that spreads on hover, focus or tap.
+                     The first card sits on top (--j: 0) and spreads to the left (--k: -1). To add a photo, replace a
+                     .deck-media div with <img class="deck-media" src="images/..." alt="">. Turn a card into
+                     <a class="deck-card deck-link" href="food.html"> once its page exists (see Athletics). -->
+                <div class="deck" style="--w: 31" tabindex="0" role="group" aria-label="Athletics, Food and Coffee. Food and Coffee coming soon.">
+                    <a class="deck-card deck-link" href="athletics.html" style="--k: -1; --j: 0">
+                        <img class="deck-media" src="images/athletics/photos/profile.jpg" alt="">
+                        <div class="deck-body">
+                            <p class="deck-kicker">Trail runs, rides &amp; races</p>
+                            <h4 class="deck-name">Athletics</h4>
+                        </div>
+                    </a>
+                    <article class="deck-card" style="--k: 0; --j: 1">
                         <div class="deck-media" aria-hidden="true"><span>Coming soon</span></div>
                         <div class="deck-body">
                             <p class="deck-kicker">Recipes &amp; restaurant reviews</p>
                             <h4 class="deck-name">Food</h4>
                         </div>
                     </article>
-                    <article class="deck-card" style="--k: 0; --j: 1">
+                    <article class="deck-card" style="--k: 1; --j: 2">
                         <div class="deck-media" aria-hidden="true"><span>Coming soon</span></div>
                         <div class="deck-body">
                             <p class="deck-kicker">Beans, brews &amp; caf&eacute;s</p>
                             <h4 class="deck-name">Coffee</h4>
-                        </div>
-                    </article>
-                    <article class="deck-card" style="--k: 1; --j: 2">
-                        <div class="deck-media" aria-hidden="true"><span>Coming soon</span></div>
-                        <div class="deck-body">
-                            <p class="deck-kicker">Trail runs, rides &amp; races</p>
-                            <h4 class="deck-name">Athletics</h4>
                         </div>
                     </article>
                 </div>
@@ -1164,8 +1167,17 @@
         })();
 
         document.querySelectorAll('.deck').forEach(deck => {
-            deck.addEventListener('click', () => deck.classList.toggle('open'));
+            deck.addEventListener('click', e => {
+                // A card that links to its page: follow it once the deck is spread (or on a mouse, where
+                // hover already spreads it); on touch, the first tap only spreads the deck.
+                if (e.target.closest('a')) {
+                    if (deck.classList.contains('open') || window.matchMedia('(hover: hover)').matches) return;
+                    e.preventDefault();
+                }
+                deck.classList.toggle('open');
+            });
             deck.addEventListener('keydown', e => {
+                if (e.target !== deck) return;  // let Enter on a focused card link navigate
                 if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); deck.classList.toggle('open'); }
             });
         });
