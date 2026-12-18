@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Personal portfolio website for Piyush Maiti (computational biomedical imaging researcher, Machine Learning/AI Engineer at Whissle.ai, amateur photographer). Static HTML/CSS/JS — no build tools, no frameworks, no dependencies. Hosted on GitHub Pages with the custom domain `piyushkmaiti.com` (set in `CNAME`).
 
-The site is three standalone pages: `index.html` (home/split landing), `research.html` (publications + research), and `portfolio.html` (photography gallery). Each page is fully self-contained: CSS lives in a `<style>` block and JS in a `<script>` block within the same file. There is no shared stylesheet or JS module — visual consistency (fonts, color tokens, layout patterns) is maintained by hand across files.
+The site is four standalone pages: `index.html` (home/split landing), `research.html` (publications + research), `portfolio.html` (photography gallery), and `athletics.html` (race milestones and favourite trail runs). Each page is fully self-contained: CSS lives in a `<style>` block and JS in a `<script>` block within the same file. There is no shared stylesheet or JS module — visual consistency (fonts, color tokens, layout patterns) is maintained by hand across files.
 
 ## Local development
 
@@ -25,6 +25,20 @@ The gallery is driven by **hardcoded manifests inside `portfolio.html`**, not by
 - `CAPTIONS` — filename → caption text (optional; missing captions fall back to a default).
 
 Categories: `portfolio`, `street`, `landscape`, `cityscape`, `random`, `old`. The gallery preloads adjacent images and shows a loading spinner during fetch. So the full "add a photo" workflow is: drop the file in the right `images/<category>/` folder → add its filename to `IMAGE_FILES[category]` (and a `CAPTIONS` entry) → run `optimize_images.py` → commit.
+
+## Athletics page (athletics.html)
+
+Two sections of hand-written cards: milestones (races, the century ride) and favourite trail runs. Each card has a static route map (two images, `.map-night` / `.map-day`, switched by the theme), an activity-type badge (Run / Ride / Trail run icon), distance and pace, an optional hover photo, and a "View on Strava" link — only that link goes to Strava, the card itself is not a link. Headings use condensed Noto Sans (`--fh`, `font-stretch: 75%`); the nav logo stays Playfair like the other pages.
+
+Images live in `images/athletics/`, named `<event>-<year>`: hover photos in `photos/` (`profile.jpg` is the home-page deck card), maps in `maps/<slug>-night.jpg` and `maps/<slug>-day.jpg`.
+
+To add a run:
+1. Get its route from Strava (the location stream, or the activity's encoded polyline) and add an entry to `tools/routes.json` with a `slug`. If it starts or ends at home, set `privacy_zone_m` (1000 is used elsewhere) — and never commit untrimmed points for such a route; store them pre-trimmed as the century ride is.
+2. Run `python tools/render_route_maps.py <slug>` (needs Pillow; caches OSM tiles in `~/.cache/route-map-tiles`). It writes the two map images.
+3. Copy an existing `<article class="ms reveal">` card, update the map paths, badge, date, title, stats and Strava link, and add `<img class="ms-photo" ...>` after the map images if there is a photo (a second one with `ms-photo ms-photo-alt` alternates on hover). Check new photos for GPS EXIF before committing.
+4. Update `athletics.html`'s `<lastmod>` in `sitemap.xml`.
+
+The maps use OpenStreetMap tiles; keep the "Maps © OpenStreetMap contributors" credit in the page note.
 
 ## Image optimization
 
